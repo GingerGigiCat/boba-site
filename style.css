@@ -1,0 +1,13 @@
+img {
+    border-radius: 10%;
+}
+
+body {
+    text-align: center;
+    font-family: "Open Sans", sans-serif;
+}
+
+h1 {
+    font-weight: 750;
+    color: slateblue;
+}
